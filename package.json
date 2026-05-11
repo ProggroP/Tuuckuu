@@ -1,0 +1,71 @@
+{
+    "author": "axel.kark@gmail.com",
+    "dependencies": {
+        "@rebble/clay": "1.0.8"
+    },
+    "keywords": [],
+    "name": "tuuckuu",
+    "pebble": {
+        "displayName": "Tuuckuu",
+        "enableMultiJS": true,
+        "messageKeys": [
+            "steps",
+            "distance",
+            "minutes",
+            "activity",
+            "style",
+            "seconds",
+            "indicator",
+            "bluetooth",
+            "buzzer"
+        ],
+        "projectType": "native",
+        "resources": {
+            "media": [
+                {
+                    "file": "images/flag.png",
+                    "name": "FLAG",
+                    "targetPlatforms": [
+                        "aplite",
+                        "basalt",
+                        "chalk",
+                        "diorite",
+                        "emery",
+                        "gabbro",
+                        "flint"
+                    ],
+                    "type": "bitmap"
+                },
+                {
+                    "file": "images/clock.png",
+                    "name": "LOGO",
+                    "targetPlatforms": [
+                        "aplite",
+                        "basalt",
+                        "chalk",
+                        "diorite",
+                        "emery",
+                        "gabbro",
+                        "flint"
+                    ],
+                    "type": "bitmap"
+                }
+            ]
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "emery",
+            "gabbro",
+            "flint"
+        ],
+        "uuid": "794a8681-83da-47ee-9f24-67827bedde56",
+        "watchapp": {
+            "watchface": true
+        }
+    },
+    "version": "2.0.0"
+}

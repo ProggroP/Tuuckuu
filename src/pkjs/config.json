@@ -1,0 +1,168 @@
+[
+  {
+    "type": "heading",
+    "defaultValue": "Tuuckuu Configuration"
+  },
+  {
+    "type": "text",
+    "defaultValue": "Configure your Tuuckuu Watchface by choosing your desired activity tracking and your daily goal.\nEnable or disable seconds dial and choose from one of the color styles."
+  },
+  {
+    "type": "section",
+    "items": [
+      {
+        "type": "heading",
+        "defaultValue": "Activity Tracking"
+      },
+      {
+        "type": "radiogroup",
+        "messageKey": "activity",
+        "label": "",
+        "options": [
+          { 
+            "label": "Steps", 
+            "defaultValue": true,
+            "value": "0" 
+          },
+          { 
+            "label": "Distance", 
+            "value": "1" 
+          },
+          { 
+            "label": "Time", 
+            "value": "2" 
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "section",
+    "items": [
+      {
+        "type": "heading",
+        "defaultValue": "Activity Settings"
+      },
+      {
+        "type": "input",
+        "messageKey": "steps",
+        "defaultValue": "5000",
+        "label": "Daily Steps",
+        "attributes": {
+          "type": "number"
+        }
+      },
+      {
+        "type": "input",
+        "messageKey": "distance",
+        "defaultValue": "2500",
+        "label": "Daily Distance (in m)",
+        "attributes": {
+          "type": "number"
+        }
+      },
+      {
+        "type": "input",
+        "messageKey": "minutes",
+        "defaultValue": "60",
+        "label": "Daily Activity Time (Minutes)",
+        "attributes": {
+          "type": "number"
+        }
+      }
+    ]
+  },
+  {
+    "type": "section",
+    "items": [
+      {
+        "type": "heading",
+        "defaultValue": "Enable / Disable"
+      },
+     {
+        "type": "toggle",
+        "messageKey": "seconds",
+        "label": "Enable Seconds",
+        "defaultValue": false
+      },
+     {
+        "type": "toggle",
+        "messageKey": "indicator",
+        "label": "Goal Reached Indicator",
+        "defaultValue": false
+      },
+     {
+        "type": "toggle",
+        "messageKey": "bluetooth",
+        "label": "Bluetooth Status",
+        "defaultValue": false
+      },
+      {
+        "type": "toggle",
+        "messageKey": "buzzer",
+        "label": "Bluetooth Disconnect Buzzer",
+        "description" : "Works only if 'Bluetooth Status' is activated"
+      }    
+    ]
+  },
+  {
+    "type": "section",
+    "items": [
+      {
+        "type": "heading",
+        "defaultValue": "Color Style"
+      },
+      {
+        "type": "radiogroup",
+        "messageKey": "style",
+        "label": "",
+        "options": [
+          { 
+            "label": "Dark", 
+            "value": "0" 
+          },
+          { 
+            "label": "Light", 
+            "value": "1" 
+          },
+          { 
+            "label": "Dark Contrast", 
+            "value": "2" 
+          },
+          { 
+            "label": "Light Contrast", 
+            "value": "3" 
+          },
+          { 
+            "label": "Blue", 
+            "value": "4" 
+          },
+          { 
+            "label": "Melon", 
+            "value": "5" 
+          },
+          { 
+            "label": "White on Black", 
+            "value": "6" 
+          },
+          { 
+            "label": "Black on White", 
+            "value": "7" 
+          },
+          { 
+            "label": "Summer", 
+            "value": "8" 
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "text",
+    "defaultValue": "<form action='https://www.paypal.com/cgi-bin/webscr' method='post' target='_top'><input type='hidden' name='cmd' value='_donations'><input type='hidden' name='business' value='mobil@kark.org'><input type='hidden' name='lc' value='US'><input type='hidden' name='item_name' value='Kieselleger'><input type='hidden' name='no_note' value='0'><input type='hidden' name='currency_code' value='USD'><input type='hidden' name='bn' value='PP-DonationsBF:btn_donateCC_LG.gif:NonHostedGuest'><input type='image' src='https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif' border='0' name='submit' alt='PayPal - The safer, easier way to pay online!'><img alt='' border='0' src='https://www.paypalobjects.com/de_DE/i/scr/pixel.gif' width='1' height='1'></form>"
+  },    
+  {
+    "type": "submit",
+    "defaultValue": "Save Settings"
+  }
+]
